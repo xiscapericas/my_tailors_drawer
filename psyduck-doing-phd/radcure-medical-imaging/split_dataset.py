@@ -14,6 +14,7 @@ import random
 from pathlib import Path
 from typing import List, Tuple
 import argparse
+from image_processor.utils.attribution import print_attribution
 
 
 def find_processed_cases(main_path: str) -> List[str]:
@@ -215,6 +216,7 @@ def copy_case_files(
 
 
 def main():
+    print_attribution("RADCURE dataset split")
     parser = argparse.ArgumentParser(
         description='Split processed RADCURE cases into Train/Validation/Test sets'
     )

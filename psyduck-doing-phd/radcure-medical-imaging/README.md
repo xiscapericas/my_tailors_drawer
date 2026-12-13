@@ -2,6 +2,10 @@
 
 Dataset-agnostic preprocessing (TotalSegmentator + GTVp) and nnUNet training/evaluation for head-and-neck tumour segmentation on **RADCURE** and **HECKTOR**.
 
+> **Project status — on hold:** This project is currently frozen while research
+> priorities are focused elsewhere. The code is shared for reuse by other
+> PhD research, but it is no longer under active development.
+
 **Documentation:** start at [`docs/README.md`](docs/README.md) — purpose, Cursor setup, and full doc index.
 
 ## Install
@@ -64,6 +68,12 @@ For HECKTOR, set `convention="hecktor"` and `cases_root=...`. More examples: [`e
 ## Security
 
 Never commit `.env`, AWS keys, or patient data. Large artifacts (`.nii.gz`, predictions) stay on the server — see [`.gitignore`](.gitignore).
+
+## Reuse and attribution
+
+This code is shared for research reuse. If you reuse, adapt, or publish work
+based on it, please credit **Xisca Pe** and cite this project. Major command
+line workflows also print an attribution and credit reminder in their logs.
 
 ## Citation
 

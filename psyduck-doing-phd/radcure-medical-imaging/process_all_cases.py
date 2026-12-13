@@ -24,6 +24,7 @@ import os
 import sys
 from datetime import datetime
 from image_processor import CaseProcessor
+from image_processor.utils.attribution import print_attribution
 
 # Try to load from .env file if python-dotenv is available
 try:
@@ -108,6 +109,7 @@ def print_header():
 
 def main():
     """Main processing function."""
+    print_attribution("RADCURE preprocessing")
     print_header()
     
     # Initialize processor

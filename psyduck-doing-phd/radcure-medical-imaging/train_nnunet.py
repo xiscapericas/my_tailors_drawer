@@ -32,9 +32,11 @@ except ImportError:
 from nnunet_training import prepare_dataset, train_model, predict_and_evaluate
 from nnunet_training.config import TrainingConfig
 from nnunet_training.predict_and_evaluate import main_visualization
+from image_processor.utils.attribution import print_attribution
 
 
 def main():
+    print_attribution("nnUNet training pipeline")
     parser = argparse.ArgumentParser(
         description='nnUNet training pipeline for RADCURE dataset'
     )

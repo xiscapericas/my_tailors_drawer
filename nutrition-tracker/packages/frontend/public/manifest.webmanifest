@@ -1,0 +1,21 @@
+{
+  "name": "Nutrition Tracker",
+  "short_name": "Nutrition",
+  "description": "Personal wellness calorie and activity tracker",
+  "theme_color": "#1a3a32",
+  "background_color": "#0f1f1c",
+  "display": "standalone",
+  "start_url": "/",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

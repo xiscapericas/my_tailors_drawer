@@ -32,6 +32,7 @@ if str(_REPO_ROOT) not in sys.path:
 
 from image_processor.conventions import HECKTOR, get_hecktor_paths, get_nnunet_case_number
 from image_processor.io.pet_align import build_pet_nnunet_channel
+from image_processor.utils.attribution import print_attribution
 from pipelines.test5.build_dataset650 import _hecktor_unique_stem, _link_or_copy
 from pipelines.test5.paths import default_hecktor_sources
 from pipelines.test8_0.paths import (
@@ -312,6 +313,7 @@ def build_one_case(
 
 
 def main() -> None:
+    print_attribution("Test 8.0 dataset builder")
     parser = argparse.ArgumentParser(
         description="Test 8.0: HECKTOR-only Test5 split + PET channel"
     )

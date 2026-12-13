@@ -1,0 +1,26 @@
+{
+  "name": "nutrition-tracker",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "npm run build -w @nutrition/shared && npm run build -w @nutrition/backend && npm run build -w @nutrition/frontend",
+    "build:shared": "npm run build -w @nutrition/shared",
+    "build:frontend": "npm run build -w @nutrition/frontend",
+    "build:backend": "npm run build -w @nutrition/backend",
+    "dev": "npm run build -w @nutrition/shared && concurrently -n shared,api,web -c blue,green,magenta \"npm run build:watch -w @nutrition/shared\" \"npm run dev -w @nutrition/backend\" \"npm run dev -w @nutrition/frontend\"",
+    "test": "npm run test -w @nutrition/shared && npm run test -w @nutrition/backend",
+    "lint": "npm run lint -w @nutrition/shared && npm run lint -w @nutrition/frontend && npm run lint -w @nutrition/backend",
+    "synth": "npm run build && npm run synth -w @nutrition/infra",
+    "deploy:dev": "npm run build && npm run deploy:dev -w @nutrition/infra"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2",
+    "typescript": "^5.8.2"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

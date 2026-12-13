@@ -50,6 +50,7 @@ import argparse
 from pathlib import Path
 from typing import Optional, Set
 from urllib.parse import urlparse
+from image_processor.utils.attribution import print_attribution
 
 # Try to load .env
 try:
@@ -458,6 +459,7 @@ def build_nnunet_dataset_from_processed(
 
 
 def main():
+    print_attribution("HECKTOR evaluation pipeline")
     parser = argparse.ArgumentParser(description="HECKTOR test1: download, process, nnUNet predict and evaluate")
     parser.add_argument("--skip-download", action="store_true", help="Skip S3 download (use existing zip)")
     parser.add_argument("--skip-process", action="store_true", help="Skip image_processor (use existing unzipped output)")

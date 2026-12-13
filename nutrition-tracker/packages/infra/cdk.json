@@ -1,0 +1,10 @@
+{
+  "app": "npx ts-node --prefer-ts-exts src/bin/app.ts",
+  "context": {
+    "environment": "dev"
+  },
+  "watch": {
+    "include": ["src/**"],
+    "exclude": ["README.md", "cdk*.json", "**/*.d.ts", "tsconfig.json", "package*.json", "node_modules", "dist"]
+  }
+}
